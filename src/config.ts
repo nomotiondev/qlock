@@ -19,6 +19,7 @@ export const BRAND = {
   // Token contract address: paste it here at launch. Empty = the token row is hidden.
   ca: "49FqBM451aV2oAozpcyyUSJguTbZLey21suzZgp3pump",
   x: "",
+  github: "https://github.com/nomotiondev/qlock",
   program: "winter5vMwvf51xrSVPTxbAAD6qiSTmPeRTSizMCQCa",
 };
 

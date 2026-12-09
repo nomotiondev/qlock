@@ -210,6 +210,9 @@ export default function App() {
           <a href={explorer("address", BRAND.program)} target="_blank" rel="noreferrer">
             Vault program
           </a>
+          <a href={BRAND.github} target="_blank" rel="noreferrer">
+            Source code
+          </a>
           <a href="https://github.com/blueshift-gg/winterwallet" target="_blank" rel="noreferrer">
             WinterWallet by Blueshift (MIT)
           </a>
